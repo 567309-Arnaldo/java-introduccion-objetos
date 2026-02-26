@@ -9,6 +9,11 @@ public class Cuenta {
 
     private static int total;
 
+    /**
+     * Constructor de la clase Cuenta
+     * @param agencia {int} expecifica la agencia
+     * @param numero {int}expecifica el numero de cuenta
+     */
     public Cuenta( int agencia, int numero) {
         this.agencia = agencia;
         this.numero = numero;
@@ -21,6 +26,11 @@ public class Cuenta {
         this.saldo = this.saldo + valor;
     }
 
+    /**
+     * Descripcion del metodo saca
+     * @param valor {double} cantidad a retirar
+     * @return {boolean} true si se pudo retirar, false si no se pudo
+     */
     public boolean saca(double valor) {
         if(this.saldo >= valor) {
             this.saldo -= valor;

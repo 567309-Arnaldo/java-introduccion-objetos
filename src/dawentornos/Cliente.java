@@ -1,5 +1,10 @@
 package dawentornos;
 
+/**
+ * Descripción de la clase cliente
+ * @author Arnaldo
+ * @version 1.1
+ */
 public class Cliente {
 
     private String nombre;
